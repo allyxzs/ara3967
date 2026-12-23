@@ -1,0 +1,33 @@
+{
+ "n": 3967,
+ "name": "Confident Quote Coach",
+ "function": "hands-on coach for pricing your services with weekly challenges and progress tracking",
+ "palette": "#6ee7b7",
+ "layout": "orbit",
+ "port": 39670,
+ "defaults": [
+  375,
+  12.0,
+  6.0,
+  75.0
+ ],
+ "result": [
+  4500.0,
+  1687.5,
+  50.0,
+  2812.5
+ ],
+ "inputs": [
+  "Weekly challenge amount",
+  "Weeks in the challenge",
+  "Weeks completed so far",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Challenge target total",
+  "Set aside so far",
+  "Adherence so far (%)",
+  "Still to go"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 84 #6ee7b734 40 86 40 106 84 M26 84 #6ee7b742 54 78 54 94 84 M40 84 #6ee7b750 66 70 66 80 84\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"78\" r=\"5\" fill=\"#6ee7b7\"/></svg>"
+}
